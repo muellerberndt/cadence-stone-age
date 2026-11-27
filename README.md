@@ -62,3 +62,7 @@ The game is retained as the environment/testbed that motivated the controlled ex
 Null and negative results are intentionally kept. The repository is meant to show what was tested, what worked, what failed, and where the current mechanism reaches its boundary.
 
 The V7 series does **not** claim learned attention, learned memory relevance, or general episodic reasoning. The next research question is whether Cadence can learn which memories are important in a given context rather than relying on a fixed fading trace.
+
+## Contact
+
+Questions, collaboration and press: [info@floatingpragma.ai](mailto:info@floatingpragma.ai).
